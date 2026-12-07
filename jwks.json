@@ -39,6 +39,14 @@
       "kid": "elara-chl-caichlsrvr-20261109",
       "n": "4mHDnGMtzUavGAk2xgjzMDyKCkotRTudIdw4RvuaU4riY0IEZClvDsJCiOwysWn90VbT2uOEEAd8GLiprLu7v6VjhXrdJQ5jKlikQVY7RW-JNHJ-8pPT6egFm6B6uqtvLtxSidMg5s_eFucwBU6BUPY1LlkoJNDKsy2-9JWnHEJmXJxeM5CXpVc6xIkOhxIxuDoYsgJZiYaf1NseRR9LaiUTHEZGLdwrlyxXgcXQF09bh46MBZtslBm7Pk0NANB1FBL64ZgETqA-O06768DeZz4Xm2zW8lwY6LUWZTmPaFsROyNUibTeG8GVjsHGhnB0rM6ZefgdfsH4AseveL4mC5CsRNVQVzDsP4r6W4yODyRSGbtTWmujsqTv-z1rtq780Mn-oAShaS-t4MFQkxeE3tfJI_wFfu-TFAn2wXC5iV04bX-5NE0jtRuTTvTiE5-Glj-EncFzi79eojsVV66jGRYE8amuYgPSI2NMzT8huV1_Z_7QDV_PIZg7aARUL5HR",
       "e": "AQAB"
+    },
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS384",
+      "kid": "elara-demo-ecwsandbox-laqbserver-20261207",
+      "n": "2eeQ0wGfMgxH5UQI6t_70f7gkzgjLBWrwgIPa_KrWM4fRUoEh3JZBdNbU8g96h8CahT93L4iRGOeJvaZWIxXekW6i4laRmYCEdAKB-pnJmFrxUR_iZTgXDfwnSIQ9pKfzDezyTZKi34Z4bcdG7faXxFWoCdH890eAs-KK-WjqzDDwwDetu84u96lhwxoZ-8dtPuXdHC-cCoGOysgG74qOq6wH3qiD5GOith3rxKK6Wygpv5uYH-gzRCZZRDwRk4Z2fojKiXKhX9M9MAnoIoIyfhY5KAzrJmA5HlyoZq2f6uKfOr8hjdXLAcymJsYORGmMt_t7XxK68If6W112DzMKdFAB25Uao9TOBPcGYiy3Tlmmn-hl9gllqS00DeybpLEohGZUR_q-hxUPGYTat8pRdwwJU0OVni72yKbllFL93GFqXprJp-A7by24e2KttDtjB5A59ftQzYXhISPAFf-Uq--MPoCCfv5Yf-LItvv3f47ECEQIFHuVpkDUMi7f5P9",
+      "e": "AQAB"
     }
   ]
   }
